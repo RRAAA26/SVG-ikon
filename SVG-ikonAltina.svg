@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 271 372">
+  <defs>
+    <style>
+      .st0 {
+        fill: #9ddae6;
+      }
+
+      .st1 {
+        fill: #6dbe45;
+      }
+    </style>
+  </defs>
+  
+  <rect id="lite_x5F_grønn_x5F_te" class="st1" x="26" y="0" width="216.5" height="366">
+   
+    
+     <animate attributeName="y"
+      from="366"
+       to="52" dur="3s" 
+       fill="freeze"/>
+  </rect>   
+  <path id="glass" class="st0" d="M26,16.08v319.84c0,6.67,5.41,12.08,12.08,12.08h191.84c6.67,0,12.08-5.41,12.08-12.08V12.08c0-6.67,5.41-12.08,12.08-12.08h0c6.61,0,11.99,5.31,12.08,11.92l4.68,347.84c.09,6.73-5.34,12.24-12.08,12.24H24.78c-13.69,0-24.78-11.1-24.78-24.78V16.08C0,9.41,5.41,4,12.08,4h1.84c6.67,0,12.08,5.41,12.08,12.08Z"/>
+</svg>
